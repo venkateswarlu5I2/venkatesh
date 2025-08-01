@@ -1,0 +1,486 @@
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'poppins',sans-serif;
+}
+body{
+    color:#1f242d;
+    background-color: #1f242d;
+}
+
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+   padding:20px 10%;
+   display:flex;
+   background: transparent;
+   justify-content:space-between;
+   align-items:center;
+   z-index:100;
+
+}
+.logo {
+position: relative;
+font-size:25px;
+color:#ffff;
+text-decoration: none;
+font-weight: 600;
+cursor: default;
+opacity:0 ;
+animation: slideRight 1s ease forwards;
+}
+
+.navbar a{
+    display:inline-block;
+    font-size: 25px;
+    color:#fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+    opacity: 1;
+    animation: slideTop .5s ease forwards;
+    animation: calc(.2s * var(--i));
+}
+.navbar a:hover{
+    color:#0ef;
+}
+
+.home{ 
+    position:relative;
+    width: 100%;
+    justify-content:space-between;
+    height:100vh;
+    background: url(one.png) no-repeat;
+    background-size:cover;
+     background-position:center;
+     display:flex;
+     align-items: center;
+     padding:70px 10% 0;
+
+}
+.home-content{
+    max-width:600px;
+}
+.home-content h3{
+    font-size:32px;
+    font-weight:700 ;
+    color: #0ef;
+    opacity: 0;
+    animation:slideBottom 1s ease forwards ;
+    animation-delay: .7s;
+
+
+}
+.home-content h3:nth-of-type(2){
+    margin-bottom: 30px;
+    animation: slideTop 1s ease forwards;
+    animation-delay: -7s;
+    
+     
+}
+.home-content h3 span{
+    color:#0ef;
+    
+
+}
+.home-content h1{
+    font-size:56px;
+    font-weight:700;
+    color: #0ef;
+    margin:-3px 0;
+    opacity: 0;
+    animation: slideRight 1s ease forwards;
+    animation-delay: 1s;
+}
+.home-content p{
+    font-size: 20px;
+    color: #0ef;
+    opacity: 1;
+    animation: slideLeft 1s ease forwards;
+    animation-delay: 1s;
+}
+
+.home-sci a{
+    display:inline-flex ;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border-radius: 2px solid #0ef;
+    border-radius: 50%;
+    font-size: 20px;
+    color:#0ef;
+    text-decoration: none;
+    transition: .5s ;
+    opacity:0 ;
+    animation: slideleft 1s ease forwards;
+    animation-delay: calc(.2s * var(--i));
+    margin:30px 15px 30px 0;
+
+}
+.home-sci a:hover{
+    background: #0ef;
+    color:#081b29;
+    box-shadow: 0 0 20px #0ef;
+}
+.btn-box{
+    display: inline-block;
+    padding: 12px 28px;
+    background:#0ef;
+    border-radius:40px ;
+    font-size: 16px;
+    color:#081b29;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600;
+    opacity: 0;
+    animation: slideTop 1s ease forwards;
+    animation-delay: 2s;
+    box-shadow: 0 0 5px #0ef,
+
+    0 0 25px #0ef
+
+
+}
+.btn-box:hover{
+    box-shadow: 0 0 5px cyan,
+    0 0 25px cyan,0 0 50px cyan,
+    0 0 100px cyan,0 0 200px cyan
+}
+.about{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 1.5rem;
+
+}
+.about-img img{
+    
+    padding-bottom: 20%;
+    max-width: 630px;
+    height: auto;
+    width: 100%;
+    border-radius: 8px;
+}
+.about-text h2{
+    font-size: 60px;
+
+
+}
+.about-text h2 span{
+    color: blue;
+}
+
+.home-img .img-box{
+    position: relative;
+    width: 32vw;
+    height: 32vw;
+    
+    border-radius: 1000%;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.home-img .img-box::before,
+.home-img .img-box::after{
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: conic-gradient(transparent,transparent,
+    transparent,#7cf03d);
+    transform: rotate(0deg);
+    animation: rotate-border 10s linear infinite;
+
+}
+.home-img .img-box .img-item {
+    position: relative;
+    width:100%;
+    height:100%;
+    background: #1f242d;
+    border-radius: 50%;
+    border: .1px solid #1f242d;
+    display: flex;
+
+    justify-content: center;
+    z-index: 1;
+    overflow: hidden;
+}
+.home-img .img-box .img-item img{
+    position: absolute;
+    top: 30px;
+    display:block;
+    width: 85% ;
+    object-fit: cover;
+    mix-blend-mode: lighten;
+}
+
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1f242d;
+    color: #fff;
+}
+
+.login-box {
+    background: #323946;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #0ef;
+    width: 320px;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0ef;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid #0ef;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.input-box label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px 0;
+    color: #aaa;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -20px;
+    font-size: 12px;
+    color: #0ef;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #0ef;
+    color: #081b29;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: cyan;
+    box-shadow: 0 0 15px cyan;
+}
+.login-page {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 10%;
+    height: 100vh;
+    background: url(one.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.login-box {
+    width: 350px;
+    background: #323946;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #0ef;
+    color: #fff;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0ef;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #0ef;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.input-box label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: #aaa;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -15px;
+    font-size: 12px;
+    color: #0ef;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background: #0ef;
+    color: #081b29;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: cyan;
+    box-shadow: 0 0 15px cyan;
+}
+.slider {
+    width: 80%;
+    height: 400px;
+    margin: 80px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #0ef;
+}
+
+.slides {
+    width: 500%;
+    height: 100%;
+    display: flex;
+}
+
+.slides input {
+    display: none;
+}
+
+.slide {
+    width: 20%;
+    transition: 0.6s;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Manual navigation dots */
+.navigation-manual {
+    position: absolute;
+    width: 100%;
+    margin-top: -40px;
+    display: flex;
+    justify-content: center;
+}
+
+.manual-btn {
+    border: 2px solid #0ef;
+    padding: 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.4s;
+    margin: 0 10px;
+}
+
+.manual-btn:hover {
+    background: #0ef;
+}
+
+/* Slide movement with radio buttons */
+#img1:checked ~ .first {
+    margin-left: 0;
+}
+#img2:checked ~ .first {
+    margin-left: -100%;
+}
+#img3:checked ~ .first {
+    margin-left: -200%;
+}
+#img4:checked ~ .first {
+    margin-left: -300%;
+}
+
+
+
+@keyframes slideRight{
+    0%{
+    transform:translateX(-100px);
+    opacity: 0;
+    }
+100%{
+    transform:translateX(0px);
+    opacity: 1;
+}
+}
+@keyframes slideleft{
+    0%{
+    transform:translateX(100px);
+    opacity: 0;
+    
+}
+100%{
+    transform:translateX(0px);
+    opacity: 1;
+}
+}
+
+@keyframes slideTop{
+    0%{
+    transform:translateY(100px);
+    opacity: 0;
+    
+}
+100%{
+    transform:translateY(0px);
+    opacity: 1;
+}
+
+}
+@keyframes slideBottom{
+    0%{
+    transform:translateY(-100px);
+    opacity: 0;
+    
+}
+100%{
+    transform:translateY(0px);
+    opacity: 1;
+}
+}
